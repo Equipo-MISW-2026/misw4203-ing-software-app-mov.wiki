@@ -5,7 +5,7 @@
 ## Product Backlog
 | HU  | Nombre | Puntos | Sprint |
 |-----|--------|--------|--------|
-| (HU01)[HU01] | Consultar catálogo de álbumes | 5 | Sprint 1 |
+| [HU01](HU01) | Consultar catálogo de álbumes | 5 | Sprint 1 |
 | HU02 | Consultar detalle de álbum | 3 | Sprint 1 |
 | HU03 | Consultar listado de artistas | 5 | Sprint 2 |
 | HU04 | Consultar detalle de artista | 3 | Sprint 2 |
